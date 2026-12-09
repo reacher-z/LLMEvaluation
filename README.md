@@ -597,6 +597,7 @@ QA is used in many vertical domains, see Vertical section below
 ---
 ### Instruction Following
 - AdvancedIF: Rubric-Based Benchmarking and Reinforcement Learning for Advancing LLM Instruction Following, Nov 2025, [arxiv](https://arxiv.org/abs/2511.10507)
+- StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs, May 2025, [arxiv](https://arxiv.org/abs/2505.20139), [code](https://github.com/TIGER-AI-Lab/StructEval)
 - Find the INTENTION OF INSTRUCTION: Comprehensive Evaluation of Instruction Understanding for Large Language Models, Dec 2024, [arxiv](https://arxiv.org/abs/2412.19450)
 - HREF: Human Response-Guided Evaluation of Instruction Following in Language Models, Dec 2024, [arxiv](https://arxiv.org/abs/2412.15524)
 - CFBench: A Comprehensive Constraints-Following Benchmark for LLMs. Aug 2024, [arxiv](https://arxiv.org/abs/2408.01122)
